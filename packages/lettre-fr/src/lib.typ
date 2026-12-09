@@ -78,7 +78,7 @@
 
   // Add the reference/subject line, if any.
   if reference != none {
-    pad(right: 10%, strong(reference))
+    pad(right: 10%, [Références~: ] + strong(reference))
   }
   if subject != none {
     pad(right: 10%, [Objet~: ] + strong(subject))
