@@ -80,7 +80,7 @@
   if author != none {
     align(right, block(
       spacing: 60pt,
-      author
+      author,
     ))
   }
 }
